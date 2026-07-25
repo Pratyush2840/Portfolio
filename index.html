@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pratyush Singh - Software Developer & AI/ML Enthusiast. B.Tech CSE student at IIITDM Jabalpur building full-stack apps and exploring RAG, LangChain, and agentic AI systems.">
+    <title>Pratyush Singh - Software Developer & AI/ML Enthusiast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial, sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EPS%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+
+    <script>
+      // TODO: replace with your own EmailJS public key (create a free account at emailjs.com)
+      (function(){
+        emailjs.init("YOUR_EMAILJS_PUBLIC_KEY");
+      })();
+    </script>
+</head>
+<body>
+    <canvas id="water-canvas" style="position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:0;"></canvas>
+    <div class="bg-animation"></div>
+
+    <div class="scroll-indicator">
+        <div class="scroll-progress"></div>
+    </div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Pratyush Singh</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="stats-btn" onclick="openStatsPopup()">🏆 Coding Stats</button></li>
+                <li><button class="stats-btn" onclick="openResumePopup()">🧾 My Resume</button></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+        <button class="stats-btn" onclick="openStatsPopup()">🏆 Coding Stats</button>
+        <button class="stats-btn" onclick="openResumePopup()">🧾 My Resume</button>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Pratyush Singh</h1>
+            <h2 class="hero-subtitle">Software Developer & AI/ML Enthusiast</h2>
+            <p class="hero-description">
+                B.Tech Computer Science Engineering student at IIITDM Jabalpur, building full-stack web applications and exploring agentic AI systems with RAG, LangChain, and LangGraph.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="photo_profile.jpg" alt="Pratyush Singh">
+            </div>
+            <div class="about-text">
+                <h3>Hello! I'm Pratyush</h3>
+                <p>
+                    I'm a Computer Science Engineering student at the Indian Institute of Information Technology, Design & Manufacturing (IIITDM) Jabalpur. My work spans full-stack web development, competitive programming, and lately, building with LLMs and agentic AI tooling like RAG pipelines and LangChain/LangGraph.
+                </p>
+                <p>
+                    I currently lead the Fusion Project, the institute's official website management system serving 2000+ students and faculty, and I've organized HackByte 2.0, Central India's largest hackathon with 800+ participants.
+                </p>
+                <p>
+                    Outside of coding, I've solved 600+ competitive programming problems across Codeforces, CodeChef, and LeetCode, and I'm active on my institute's Lawn Tennis and Sports Committee.
+                </p>
+            </div>
+        </div>
+    </section>
+
+  <section id="skills" class="section">
+    <h2 class="section-title">Skills & Expertise</h2>
+    <div class="skills-grid">
+        <div class="skill-category">
+            <h3>Languages</h3>
+            <div class="skill"><span>C++</span><div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div></div>
+            <div class="skill"><span>Python</span><div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div></div>
+            <div class="skill"><span>JavaScript</span><div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div></div>
+            <div class="skill"><span>TypeScript</span><div class="skill-bar"><div class="skill-progress" style="width: 78%"></div></div></div>
+            <div class="skill"><span>Java</span><div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div></div>
+            <div class="skill"><span>PHP</span><div class="skill-bar"><div class="skill-progress" style="width: 72%"></div></div></div>
+            <div class="skill"><span>SQL</span><div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div></div>
+        </div>
+
+        <div class="skill-category">
+            <h3>Frameworks & Libraries</h3>
+            <div class="skill"><span>React.js</span><div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div></div>
+            <div class="skill"><span>Express.js</span><div class="skill-bar"><div class="skill-progress" style="width: 82%"></div></div></div>
+            <div class="skill"><span>Node.js</span><div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div></div>
+            <div class="skill"><span>Bootstrap</span><div class="skill-bar"><div class="skill-progress" style="width: 78%"></div></div></div>
+            <div class="skill"><span>Tailwind CSS</span><div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div></div>
+            <div class="skill"><span>TensorFlow</span><div class="skill-bar"><div class="skill-progress" style="width: 65%"></div></div></div>
+        </div>
+
+        <div class="skill-category">
+            <h3>AI / ML & Data Engineering</h3>
+            <div class="skill"><span>RAG Pipelines</span><div class="skill-bar"><div class="skill-progress" style="width: 65%"></div></div></div>
+            <div class="skill"><span>LangChain</span><div class="skill-bar"><div class="skill-progress" style="width: 65%"></div></div></div>
+            <div class="skill"><span>LangGraph</span><div class="skill-bar"><div class="skill-progress" style="width: 60%"></div></div></div>
+            <div class="skill"><span>Apache Kafka</span><div class="skill-bar"><div class="skill-progress" style="width: 55%"></div></div></div>
+            <div class="skill"><span>Pandas</span><div class="skill-bar"><div class="skill-progress" style="width: 78%"></div></div></div>
+            <div class="skill"><span>NumPy</span><div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div></div>
+        </div>
+
+        <div class="skill-category">
+            <h3>Tools & DevOps</h3>
+            <div class="skill"><span>Git/GitHub</span><div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div></div>
+            <div class="skill"><span>Docker</span><div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div></div>
+            <div class="skill"><span>CI/CD Pipelines</span><div class="skill-bar"><div class="skill-progress" style="width: 70%"></div></div></div>
+            <div class="skill"><span>Postman</span><div class="skill-bar"><div class="skill-progress" style="width: 82%"></div></div></div>
+            <div class="skill"><span>MySQL</span><div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div></div>
+            <div class="skill"><span>MongoDB</span><div class="skill-bar"><div class="skill-progress" style="width: 78%"></div></div></div>
+        </div>
+    </div>
+</section>
+
+
+           <div class="popup-overlay" id="statsPopup">
+        <div class="popup-content">
+            <button class="popup-close" onclick="closeStatsPopup()">×</button>
+            <h2 class="stats-title">Live Coding Achievements</h2>
+            <div class="stats-grid">
+                <div class="stat-card" data-platform="codeforces">
+                    <div class="platform-icon">
+                        <img src="https://codeforces.org/s/0/images/codeforces-sponsored-by-ton.png" alt="Codeforces">
+                    </div>
+                    <div class="platform-name">Codeforces</div>
+                    <div class="problem-count" id="codeforces-count">--</div>
+                    <div class="count-label">Problems Solved</div>
+                    <a href="https://codeforces.com/profile/pratyush40" class="platform-link" target="_blank">View Profile</a>
+                    <button onclick="fetchCodeforces()" class="refresh-btn">↻ Refresh</button>
+                </div>
+
+                <div class="stat-card" data-platform="leetcode">
+                    <div class="platform-icon">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode">
+                    </div>
+                    <div class="platform-name">LeetCode</div>
+                    <div class="problem-count" id="leetcode-count">--</div>
+                    <div class="count-label">Problems Solved</div>
+                    <a href="https://leetcode.com/u/pratyush40/" class="platform-link" target="_blank">View Profile</a>
+                    <button onclick="fetchLeetCode()" class="refresh-btn">↻ Refresh</button>
+                </div>
+
+                <div class="stat-card" data-platform="codechef">
+                    <div class="platform-icon">
+                        <img src="https://www.codechef.com/sites/all/themes/abessive/cc-logo.png" alt="CodeChef">
+                    </div>
+                    <div class="platform-name">CodeChef</div>
+                    <div class="problem-count" id="codechef-count">--</div>
+                    <div class="count-label">Problems Solved</div>
+                    <a href="https://www.codechef.com/users/pratyush400" class="platform-link" target="_blank">View Profile</a>
+                    <button onclick="fetchCodeChef()" class="refresh-btn">↻ Refresh</button>
+                </div>
+            </div>
+
+            <div class="last-updated" id="last-updated">
+                Click refresh buttons to fetch live data
+            </div>
+        </div>
+    </div>
+
+
+
+
+  <section id="projects" class="section">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card" data-link="https://github.com/Pratyush2840/CollegeBazar" onclick="openProject(this)">
+            <div class="project-header">
+                <h3>College Bazar — Full-Stack Campus Marketplace Platform</h3>
+                <div class="project-links">
+                    <a href="https://github.com/Pratyush2840/CollegeBazar" class="project-link github-link" onclick="event.stopPropagation()" target="_blank" title="View on GitHub">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <!-- TODO: add deployed/live demo link once available -->
+                </div>
+            </div>
+            <ul class="project-list">
+                <li>Built a full-stack peer-to-peer marketplace enabling college students to list, browse, and bid on products, with a React 19 + Vite frontend and a REST API on Node.js/Express 5.</li>
+                <li>Designed a PostgreSQL schema with SSL-secured connections to support product listings, bidding history, and user/admin data with referential integrity.</li>
+                <li>Implemented secure authentication combining JWT-based sessions with Google OAuth 2.0 for one-click sign-in.</li>
+                <li>Developed a real-time bidding system with dedicated REST endpoints for buyers to place and track offers, backed by Cloudinary image uploads, node-cron listing cleanup, and Nodemailer notifications.</li>
+            </ul>
+            <div class="project-tech">
+                <span class="tech-tag">React 19</span>
+                <span class="tech-tag">Vite</span>
+                <span class="tech-tag">Node.js/Express 5</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">JWT & Google OAuth</span>
+                <span class="tech-tag">Cloudinary</span>
+                <span class="tech-tag">GSAP</span>
+            </div>
+            <div class="project-overlay">
+                <span class="click-indicator">Click to view project</span>
+            </div>
+        </div>
+
+        <!-- TODO: add deployed/live demo link once available -->
+        <div class="project-card" data-link="https://github.com/Pratyush2840/Expeneso" onclick="openProject(this)">
+            <div class="project-header">
+                <h3>Expenso — Graph-Based Expense Splitter</h3>
+                <div class="project-links">
+                    <a href="https://github.com/Pratyush2840/Expeneso" class="project-link github-link" onclick="event.stopPropagation()" target="_blank" title="View on GitHub">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <ul class="project-list">
+                <li>Built a full-stack Splitwise-style expense-splitting platform (Django REST Framework + React/TypeScript SPA) with JWT auth, Google Sign-In, and 11 cleanly separated backend modules in a modular-monolith architecture.</li>
+                <li>Designed and implemented a graph-based debt-simplification algorithm (O(n log n) greedy creditor/debtor matching) to minimize settlement transactions within a group.</li>
+                <li>Achieved 275 backend tests at 99% coverage and 117 frontend tests, with GitHub Actions CI enforcing lint, tests, and dependency vulnerability scans on every push.</li>
+                <li>Engineered financial data integrity using integer-cents arithmetic, row-level database locking to prevent race conditions on concurrent settlements, and the largest-remainder method for exact split allocation.</li>
+                <li>Integrated Stripe for server-side payment verification, the Claude API for AI-assisted expense categorization, and Redis cache-aside caching for balance computation.</li>
+            </ul>
+            <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django REST Framework</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">React 19</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Stripe API</span>
+                <span class="tech-tag">Claude API</span>
+                <span class="tech-tag">GitHub Actions CI/CD</span>
+            </div>
+            <div class="project-overlay">
+                <span class="click-indicator">Click to view project</span>
+            </div>
+        </div>
+
+        <!-- TODO: add deployed/live demo link once available -->
+        <div class="project-card" data-link="https://github.com/Pratyush2840/Voice-AI-Finance-Agent" onclick="openProject(this)">
+            <div class="project-header">
+                <h3>Voice AI Finance Agent — Multi-Agent RAG System</h3>
+                <div class="project-links">
+                    <a href="https://github.com/Pratyush2840/Voice-AI-Finance-Agent" class="project-link github-link" onclick="event.stopPropagation()" target="_blank" title="View on GitHub">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <ul class="project-list">
+                <li>Built a production-oriented, multi-agent voice AI system for personal finance management, supporting both voice and text interaction via a modular orchestrator that routes requests to specialized Finance, Research, and Action agents.</li>
+                <li>Backed responses with a RAG pipeline (FAISS vector search + Sentence-Transformers embeddings) for context-aware answers grounded in the user's financial data.</li>
+                <li>Implemented core finance operations (invoicing, transactions, reminders), proactive budget-goal tracking with spending alerts, and a receipt/PDF ingestion pipeline using OCR + LLM extraction to auto-generate expense entries.</li>
+                <li>Added production-readiness features — auth, rate limiting, structured logging, and request tracing — and deployed to Render with PostgreSQL for persistence.</li>
+                <li>Integrated Whisper for speech-to-text and gTTS for text-to-speech in a browser-based voice/text UI built with FastAPI + WebSockets.</li>
+            </ul>
+            <div class="project-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">WebSockets</span>
+                <span class="tech-tag">OpenAI API</span>
+                <span class="tech-tag">FAISS (RAG)</span>
+                <span class="tech-tag">Whisper</span>
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Pytest</span>
+            </div>
+            <div class="project-overlay">
+                <span class="click-indicator">Click to view project</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="achievements" class="section">
+        <h2 class="section-title">Achievements & Leadership</h2>
+
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="achievement-icon">🧩</div>
+                <h4>600+ Problems Solved</h4>
+                <p>Across Codeforces (Pupil, 1215), CodeChef (3-star, 1622) and LeetCode.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🏁</div>
+                <h4>Newbie Programming Contest</h4>
+                <p>Placed 12th out of 200+ participants.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🎓</div>
+                <h4>NPTEL Elite - Joy of Computing (Python)</h4>
+                <p>Scored 82%, ranking in the top 5% nationwide.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🚁</div>
+                <h4>School Science Exhibition 2019</h4>
+                <p>1st place - led a 4-member team building an autonomous drone.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🗣️</div>
+                <h4>Inter-Branch English Vocabulary Competition</h4>
+                <p>2nd place at IIITDM Jabalpur.</p>
+            </div>
+        </div>
+
+        <div class="leadership-grid">
+            <div class="leadership-card">
+                <span class="badge">2024</span>
+                <div class="role">Event Coordinator - HackByte 2.0</div>
+                <div class="org">IIITDM Jabalpur · Central India's largest hackathon</div>
+                <p>Led a 15-member organizing committee managing a ₹5,00,000+ budget, 20+ sponsor partnerships, and 800+ participants.</p>
+            </div>
+            <div class="leadership-card">
+                <span class="badge">2023 - Present</span>
+                <div class="role">Project Lead - Fusion Project</div>
+                <div class="org">IIITDM Jabalpur · Institute website management system</div>
+                <p>Leading development and year-round maintenance of the institute's official website, serving 2000+ students and faculty.</p>
+            </div>
+            <div class="leadership-card">
+                <span class="badge">2023 - Present</span>
+                <div class="role">Sports Committee Member - Lawn Tennis Club</div>
+                <div class="org">IIITDM Jabalpur</div>
+                <p>Organized the "Enthuse" sports fest with 500+ participants across 12 categories.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3 style="margin-bottom: 2rem; color: var(--primary);">Get In Touch</h3>
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">📧</span>
+                    <div>
+                        <strong>Email</strong>
+                        <p>psingh080604@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">📱</span>
+                    <div>
+                        <strong>Phone</strong>
+                        <p>+91 7465987557</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">📍</span>
+                    <div>
+                        <strong>Location</strong>
+                        <p>IIITDM Jabalpur, MP, India</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">💼</span>
+                    <div>
+                        <strong>LinkedIn</strong>
+                        <p><a href="https://linkedin.com/in/pratyush-singh" style="color: white;" target="_blank">linkedin.com/in/pratyush-singh</a></p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span style="font-size: 1.5rem;">💻</span>
+                    <div>
+                        <strong>GitHub</strong>
+                        <p><a href="https://github.com/Pratyush2840" style="color: white;" target="_blank">github.com/Pratyush2840</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+
+                <h3 style="margin-bottom: 2rem; color: var(--primary);">Send Message</h3>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                <p style="margin-top: 1rem; text-align: center; color: var(--gray); font-size: 0.85rem;">
+                    Or email me directly at <a href="mailto:psingh080604@gmail.com" style="color: var(--accent);">psingh080604@gmail.com</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+ <footer>
+    <div class="social-links">
+        <a href="mailto:psingh080604@gmail.com" class="social-link" title="Email">
+            <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Email" width="24" height="24">
+        </a>
+        <a href="https://codeforces.com/profile/pratyush40" class="social-link" target="_blank" title="Codeforces">
+            <img src="https://img.icons8.com/?size=160&id=jldAN67IAsrW&format=png" alt="Codeforces" width="24" height="24">
+        </a>
+        <a href="https://leetcode.com/u/pratyush40/" class="social-link" target="_blank" title="LeetCode">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" width="24" height="24">
+        </a>
+        <a href="https://github.com/Pratyush2840" class="social-link" target="_blank" title="GitHub">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" width="24" height="24">
+        </a>
+        <a href="https://linkedin.com/in/pratyush-singh" class="social-link" target="_blank" title="LinkedIn">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" width="24" height="24">
+        </a>
+    </div>
+    <p>&copy; 2026 Pratyush Singh. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>
